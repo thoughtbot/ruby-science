@@ -1,0 +1,8 @@
+#!/bin/sh
+
+set -e
+
+for format in website website-markdown; do
+  podman run --volume $PWD:/src localhost/paperback build --format $format --package book
+  cp build/ruby-science/ruby-science.*.zip release/
+done
