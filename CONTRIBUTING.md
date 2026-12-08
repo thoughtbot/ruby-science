@@ -108,5 +108,5 @@ pull request 6.
 
 ## Releasing
 
-Run `paperback release` to build all output targets in the `release` directory.
-Then commit and push up to GitHub.
+Run `bin/build-book` to build the HTML and Markdown versions published on
+thoughtbot.com into the `release` directory. Then commit and push up to GitHub.
