@@ -29,7 +29,7 @@ improve it by grouping the related parameters into an object:
 By introducing the new parameter object `recipient` we can naturally group the
 attributes `first_name`, `last_name`, and `email` together.
 
-` app/models/recipient.rb
+` app/models/recipient.rb@6357f26
 
 ` app/mailers/mailer.rb@28f3651
 
